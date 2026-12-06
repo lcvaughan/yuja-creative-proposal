@@ -1,1 +1,0 @@
-# yuja-creative-proposal
